@@ -3,7 +3,7 @@ from huggingface_hub import HfApi, create_repo
 import os
 
 
-repo_id = "Harshverma09/Bank-Customer-Churn"
+repo_id = "Harshverma09/Bank_Customer_Churn"
 repo_type = "dataset"
 
 # Initialize API client

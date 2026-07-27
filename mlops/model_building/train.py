@@ -17,10 +17,10 @@ from huggingface_hub.utils import RepositoryNotFoundError, HfHubHTTPError
 
 api = HfApi()
 
-Xtrain_path = "hf://datasets/Harshverma09/Bank-Customer-Churn/Xtrain.csv"
-Xtest_path = "hf://datasets/Harshverma09/Bank-Customer-Churn/Xtest.csv"
-ytrain_path = "hf://datasets/Harshverma09/Bank-Customer-Churn/ytrain.csv"
-ytest_path = "hf://datasets/Harshverma09/Bank-Customer-Churn/ytest.csv"
+Xtrain_path = "hf://datasets/Harshverma09/Bank_Customer_Churn/Xtrain.csv"
+Xtest_path = "hf://datasets/Harshverma09/Bank_Customer_Churn/Xtest.csv"
+ytrain_path = "hf://datasets/Harshverma09/Bank_Customer_Churn/ytrain.csv"
+ytest_path = "hf://datasets/Harshverma09/Bank_Customer_Churn/ytest.csv"
 
 Xtrain = pd.read_csv(Xtrain_path)
 Xtest = pd.read_csv(Xtest_path)
